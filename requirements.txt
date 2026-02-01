@@ -1,0 +1,20 @@
+# Deep Learning and Computer Vision
+ultralytics
+torch
+opencv-python
+
+# Data Processing and Analysis
+numpy
+pandas
+
+# Data Visualization
+matplotlib
+seaborn
+
+# Excel Processing
+openpyxl
+
+# Utilities
+PyYAML
+tqdm
+scikit-learn

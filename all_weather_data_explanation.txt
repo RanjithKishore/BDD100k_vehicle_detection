@@ -1,0 +1,254 @@
+
+============================================================
+IMAGES FOUND:
+============================================================
+Train: 70000 images
+Val: 10000 images
+Test: 20000 images
+Total: 100000 images
+============================================================
+
+
+============================================================
+SELECTING IMAGES WITH STRATIFIED SAMPLING
+============================================================
+
+Total images available: 100000
+Requested: 12000 images (80:10:10 split)
+
+Original Full Dataset Distribution:
+  Total images: 100000
+
+  Weather:
+    clear: 53514 (53.5%)
+    overcast: 12591 (12.6%)
+    undefined: 11631 (11.6%)
+    snowy: 7891 (7.9%)
+    rainy: 7127 (7.1%)
+    partly cloudy: 7065 (7.1%)
+    foggy: 181 (0.2%)
+
+  Time of Day:
+    daytime: 52504 (52.5%)
+    night: 39993 (40.0%)
+    dawn/dusk: 7287 (7.3%)
+    undefined: 216 (0.2%)
+
+  Scene (top 5):
+    city street: 61981 (62.0%)
+    highway: 24982 (25.0%)
+    residential: 11740 (11.7%)
+    parking lot: 535 (0.5%)
+    undefined: 517 (0.5%)
+
+  Vehicle Type Distribution (by bbox count):
+    Car: 1021811 (93.2%)
+    Truck: 42963 (3.9%)
+    Bus: 16502 (1.5%)
+    Bike: 10232 (0.9%)
+    Motor: 4295 (0.4%)
+    Train: 179 (0.0%)
+
+  Images with rare vehicles:
+    Has truck: 27104 (27.1%)
+    Has bus: 12704 (12.7%)
+    Has bike: 6110 (6.1%)
+    Has motor: 3258 (3.3%)
+    Avg vehicles per image: 11.0
+
+------------------------------------------------------------
+Performing multi-factor stratified sampling...
+Factors: Weather + Time of Day + Scene + Vehicle Types
+------------------------------------------------------------
+
+Sampling from TRAIN split (70000 -> 9600)...
+  Found 223 unique strata
+  Reserved 410 samples for minimum representation
+
+Sampling from VAL split (10000 -> 1200)...
+  Found 151 unique strata
+  Reserved 151 samples for minimum representation
+
+Sampling from TEST split (20000 -> 1200)...
+  Found 175 unique strata
+  Reserved 175 samples for minimum representation
+
+Selected TRAIN Distribution:
+  Total images: 9600
+
+  Weather:
+    clear: 5004 (52.1%)
+    overcast: 1204 (12.5%)
+    undefined: 1145 (11.9%)
+    snowy: 788 (8.2%)
+    rainy: 731 (7.6%)
+    partly cloudy: 683 (7.1%)
+    foggy: 45 (0.5%)
+
+  Time of Day:
+    daytime: 4993 (52.0%)
+    night: 3803 (39.6%)
+    dawn/dusk: 756 (7.9%)
+    undefined: 48 (0.5%)
+
+  Scene (top 5):
+    city street: 5832 (60.8%)
+    highway: 2381 (24.8%)
+    residential: 1141 (11.9%)
+    parking lot: 101 (1.1%)
+    undefined: 91 (0.9%)
+
+  Vehicle Type Distribution (by bbox count):
+    Car: 97556 (93.1%)
+    Truck: 4183 (4.0%)
+    Bus: 1628 (1.6%)
+    Bike: 974 (0.9%)
+    Motor: 434 (0.4%)
+    Train: 26 (0.0%)
+
+  Images with rare vehicles:
+    Has truck: 2593 (27.0%)
+    Has bus: 1249 (13.0%)
+    Has bike: 569 (5.9%)
+    Has motor: 321 (3.3%)
+    Avg vehicles per image: 10.9
+
+Selected VAL Distribution:
+  Total images: 1200
+
+  Weather:
+    clear: 594 (49.5%)
+    overcast: 149 (12.4%)
+    undefined: 149 (12.4%)
+    snowy: 104 (8.7%)
+    rainy: 99 (8.2%)
+    partly cloudy: 98 (8.2%)
+    foggy: 7 (0.6%)
+
+  Time of Day:
+    daytime: 608 (50.7%)
+    night: 459 (38.2%)
+    dawn/dusk: 122 (10.2%)
+    undefined: 11 (0.9%)
+
+  Scene (top 5):
+    city street: 691 (57.6%)
+    highway: 299 (24.9%)
+    residential: 167 (13.9%)
+    undefined: 18 (1.5%)
+    parking lot: 16 (1.3%)
+
+  Vehicle Type Distribution (by bbox count):
+    Car: 12376 (93.2%)
+    Truck: 506 (3.8%)
+    Bus: 198 (1.5%)
+    Bike: 136 (1.0%)
+    Motor: 51 (0.4%)
+    Train: 5 (0.0%)
+
+  Images with rare vehicles:
+    Has truck: 330 (27.5%)
+    Has bus: 150 (12.5%)
+    Has bike: 64 (5.3%)
+    Has motor: 33 (2.8%)
+    Avg vehicles per image: 11.1
+
+Selected TEST Distribution:
+  Total images: 1200
+
+  Weather:
+    clear: 592 (49.3%)
+    overcast: 156 (13.0%)
+    undefined: 150 (12.5%)
+    snowy: 104 (8.7%)
+    partly cloudy: 92 (7.7%)
+    rainy: 92 (7.7%)
+    foggy: 14 (1.2%)
+
+  Time of Day:
+    daytime: 600 (50.0%)
+    night: 470 (39.2%)
+    dawn/dusk: 120 (10.0%)
+    undefined: 10 (0.8%)
+
+  Scene (top 5):
+    city street: 679 (56.6%)
+    highway: 299 (24.9%)
+    residential: 159 (13.2%)
+    parking lot: 28 (2.3%)
+    undefined: 22 (1.8%)
+
+  Vehicle Type Distribution (by bbox count):
+    Car: 12312 (93.2%)
+    Truck: 549 (4.2%)
+    Bus: 189 (1.4%)
+    Bike: 104 (0.8%)
+    Motor: 55 (0.4%)
+    Train: 4 (0.0%)
+
+  Images with rare vehicles:
+    Has truck: 334 (27.8%)
+    Has bus: 144 (12.0%)
+    Has bike: 55 (4.6%)
+    Has motor: 44 (3.7%)
+    Avg vehicles per image: 11.0
+
+Selected COMBINED Distribution:
+  Total images: 12000
+
+  Weather:
+    clear: 6190 (51.6%)
+    overcast: 1509 (12.6%)
+    undefined: 1444 (12.0%)
+    snowy: 996 (8.3%)
+    rainy: 922 (7.7%)
+    partly cloudy: 873 (7.3%)
+    foggy: 66 (0.5%)
+
+  Time of Day:
+    daytime: 6201 (51.7%)
+    night: 4732 (39.4%)
+    dawn/dusk: 998 (8.3%)
+    undefined: 69 (0.6%)
+
+  Scene (top 5):
+    city street: 7202 (60.0%)
+    highway: 2979 (24.8%)
+    residential: 1467 (12.2%)
+    parking lot: 145 (1.2%)
+    undefined: 131 (1.1%)
+
+  Vehicle Type Distribution (by bbox count):
+    Car: 122244 (93.1%)
+    Truck: 5238 (4.0%)
+    Bus: 2015 (1.5%)
+    Bike: 1214 (0.9%)
+    Motor: 540 (0.4%)
+    Train: 35 (0.0%)
+
+  Images with rare vehicles:
+    Has truck: 3257 (27.1%)
+    Has bus: 1543 (12.9%)
+    Has bike: 688 (5.7%)
+    Has motor: 398 (3.3%)
+    Avg vehicles per image: 10.9
+
+============================================================
+SAVING IMAGE LISTS
+============================================================
+✓ Saved 9600 training images to: all_weather_selection\all_weather_train_images.txt
+✓ Saved 1200 validation images to: all_weather_selection\all_weather_val_images.txt
+✓ Saved 1200 test images to: all_weather_selection\all_weather_test_images.txt
+✓ Saved summary to: all_weather_selection\selection_summary.txt
+
+============================================================
+
+============================================================
+SELECTION COMPLETE!
+============================================================
+
+Check the 'all_weather_selection' folder for:
+  - all_weather_train_images.txt (9,600 images)
+  - all_weather_val_images.txt (1,200 images)
+  - all_weather_test_images.txt (1,200 images)
+  - selection_summary.txt (distribution details)
